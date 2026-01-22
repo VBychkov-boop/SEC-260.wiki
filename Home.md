@@ -11,3 +11,5 @@ This is all documentation of the Web and Security applications class
 [HTML and Vi basics](https://github.com/VBychkov-boop/SEC-260/wiki/Week-1-%E2%80%90-HTML-and-Vi-basics)
 
 **Week 2**
+
+[Week 2 Notes- Web Resources & Paths](https://github.com/VBychkov-boop/SEC-260/wiki/Week-2-Notes-%E2%80%90--Web-Resources-&-Paths)
