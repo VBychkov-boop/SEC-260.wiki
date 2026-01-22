@@ -1,5 +1,7 @@
 Welcome to the SEC-260 wiki!
 This is all documentation of the Web and Security applications class
+
+
 **Week 1**
 
 
