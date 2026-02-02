@@ -15,5 +15,6 @@ This is all documentation of the Web and Security applications class
 [Week 2 Notes- Web Resources & Paths](https://github.com/VBychkov-boop/SEC-260/wiki/Week-2-Notes-%E2%80%90--Web-Resources-&-Paths)
 
 **Week 3**
+
 [Different kinds of 400 error codes](https://github.com/VBychkov-boop/SEC-260/wiki/Different-400-error-code)
 
