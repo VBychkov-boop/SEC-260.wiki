@@ -1,10 +1,10 @@
 ### List of different level 400 codes 
 
-*Level 400 bad request - The server will not process the request due to the client error- which is usually a malformed request syntax, invalid URL, or corrupted cookies.
+* Level 400 bad request - The server will not process the request due to the client error- which is usually a malformed request syntax, invalid URL, or corrupted cookies.
 
-*401 Unautorized - The client must authenticate itself to get the requested response. This usually involves logging in with a valid username or password, or providing an API token.
+* 401 Unautorized - The client must authenticate itself to get the requested response. This usually involves logging in with a valid username or password, or providing an API token.
 
-*402 Payment Required - Reserved for future use and is typically used specific platforms to dondicate a payment * or billing issue.
+* 402 Payment Required - Reserved for future use and is typically used specific platforms to dondicate a payment * or billing issue.
 * 403 Forbidden: The client is authenticated (or not required to be), but does not have permission to access the specific resource. Re-authenticating makes no difference.
 * 404 Not Found: A very common error indicating that the requested resource could not be found on the server. The URL may be mistyped, or the page may have been moved or deleted.
 * 405 Method Not Allowed: The server understands the request but the HTTP method used (e.g., POST, GET, PUT, DELETE) is not allowed for the requested resource.
