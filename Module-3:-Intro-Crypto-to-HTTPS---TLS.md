@@ -42,7 +42,7 @@ Use encryption to prevent unauthorized discloser of data
 - Asymmetric encryption (Public key)
 * Some processes combine both types
 
-What's Symmetric Encryption?
+### What's Symmetric Encryption?
 * One secret key: (Number, word, a random string)
 - Applied to a message to change the content in a particular way.
 - Can be as simple as shifting each letter by a number of places in the alphabet. (IE: Ceaser Cipher) 
