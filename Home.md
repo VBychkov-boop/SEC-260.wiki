@@ -18,3 +18,6 @@ This is all documentation of the Web and Security applications class
 
 [Different kinds of 400 error codes](https://github.com/VBychkov-boop/SEC-260/wiki/Different-400-error-code)
 
+**Week 4**
+
+[Certificates and Certificate Authorities](https://github.com/VBychkov-boop/SEC-260/wiki/Week-4:-Certificates-and-Certificate-Authorities)
