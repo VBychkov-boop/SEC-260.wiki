@@ -2,39 +2,57 @@ TCP 3-Way Handshake
 The process that establishes a TCP connection between client and server:
 
 SYN - Client sends a synchronization packet to server (with initial sequence number)
+
 SYN-ACK - Server acknowledges and sends its own SYN (with its sequence number)
+
 ACK - Client acknowledges the server's SYN
 
 This ensures both sides are ready to communicate reliably.
+
 Web Resources (Static and Dynamic)
+
 Static Resources:
 
 Fixed content that doesn't change per request
+
 Examples: HTML files, images, CSS, JavaScript files, PDFs
+
 Served directly from the file system
 
 Dynamic Resources:
 
 Generated on-the-fly based on request parameters, user data, or database queries
+
 Examples: search results, personalized dashboards, shopping carts
+
 Created by server-side programs (PHP, Python, Node.js, etc.)
 
 URL and Locating Resources
+
 URL Structure:
+
 scheme://host:port/path?query#fragment
+
 Example: https://www.example.com:443/products/shoes?size=10&color=blue#reviews
 
 Scheme: Protocol (http, https, ftp)
+
 Host: Domain name or IP address
+
 Port: Optional (default: 80 for HTTP, 443 for HTTPS)
+
 Path: Location of resource on server
+
 Query: Parameters passed to resource
+
 Fragment: Specific section within resource
 
 Absolute and Relative Paths
+
 Absolute Paths:
 
 Complete URL or path from root
+
 Examples:
 
 https://example.com/images/logo.png
@@ -48,7 +66,9 @@ Path relative to current document location
 Examples:
 
 logo.png (same directory)
+
 ../images/logo.png (up one directory, then into images)
+
 ./assets/style.css (current directory, then assets)
 
 
