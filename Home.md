@@ -21,4 +21,5 @@ This is all documentation of the Web and Security applications class
 **Week 4**
 
 [Certificates and Certificate Authorities](https://github.com/VBychkov-boop/SEC-260/wiki/Week-4:-Certificates-and-Certificate-Authorities)
+
 [Certificate AI Lab](https://github.com/VBychkov-boop/SEC-260/wiki/Cert-AI-Lab)
