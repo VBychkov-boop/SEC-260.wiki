@@ -81,3 +81,6 @@ On CA Server:
 Ob web server:
 `cat websrv.key`
 `cat websrv.crt`
+
+AI Chat used for this assignment: 
+https://claude.ai/share/b1133eac-d4fb-4a0a-9b0c-c1cb9ef0938b
