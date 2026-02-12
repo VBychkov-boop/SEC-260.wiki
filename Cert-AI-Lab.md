@@ -8,7 +8,8 @@ The main goal of this lab is to build a Certificate Authority for the CA and Web
 * Add new user to the wheel group, within Rocky's admin circle. `sudo usermod -aG wheel Victoria.`
 
 ## Phase 1: Generate Private Keys 
-### On the web server: `openssl genrsa -out websrv.key 2048`
+### On the web server:
+ `openssl genrsa -out websrv.key 2048`
 This command does:
 * genrsa = Genrates an RSA private key.
 * -out webrsv.key = Output filename 
