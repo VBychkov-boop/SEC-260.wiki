@@ -37,7 +37,34 @@ It likely will not be running, so run it as any normal service.
 <img width="914" height="261" alt="image" src="https://github.com/user-attachments/assets/df37ce58-b5d4-4c48-ba2e-dabc011582e6" />
 
 ### Configure and enable fail2ban
-`bash
-sudo systemctl enable fail2ban --now
-sudo ssystemctl status fail2ban
+
+`sudo systemctl enable fail2ban --now
+sudo ssystemctl status fail2ban`
+
+sudo vi /etc/fail2ban/jail.local
+
+
+
+
+Add this content to configure: 
+
+bash
+`[DEFAULT]
+bantime  = 600
+findtime = 300
+maxretry = 100
+
+[apache-req]
+enabled  = true
+port     = http,https
+filter   = apache-req
+logpath  = /var/log/httpd/access_log
+maxretry = 100
+findtime = 300
+bantime  = 600
 `
+
+
+
+
+
