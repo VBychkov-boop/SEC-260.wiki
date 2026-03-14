@@ -38,7 +38,6 @@ It likely will not be running, so run it as any normal service.
 
 ### Configure and enable fail2ban
 `bash
-
 sudo systemctl enable fail2ban --now
 sudo ssystemctl status fail2ban
 `
