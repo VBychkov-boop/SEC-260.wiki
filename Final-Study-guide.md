@@ -1,6 +1,6 @@
 ## Web Application Tiers
 
-* Data tier
+* Data tier (Database)
 
 Data tier consists of a database that stores, manages and retrieves data. We use MySQL in this for class, but not limited to, PostgreSQL and MongoDB.
 
