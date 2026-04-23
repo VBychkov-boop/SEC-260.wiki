@@ -157,4 +157,49 @@ function/method
 
 
 
+## PHP
+
+* PHP is a server side scripting language
+ - Originally personal Homepage
+ - Now - PHP Hypertext Preprocessor
+
+
+* PHP code may be embedded into HTML code, or it can be used in combination with various web template systems, web content management systems and web frameworks
+
+* PHP code is usually processed by a PHP interpreter implemented as a module in the web server.
+
+* The web server combines the results of executed PHp code, which may be any type of data (including images) to generate a web page
+
+<img width="715" height="367" alt="image" src="https://github.com/user-attachments/assets/34ae5f32-a12f-4e76-a8f8-d6abc28e2a9c" />
+
+### PHP tag delimiters 
+
+`<?php echp 'foo'; ?>
+
+Anything inside these delimiters will be processed as PHP code before resulting page is returned.
+
+
+
+https://www.php.net/manual/en/funcref.php
+
+
+## Web Shell 
+
+### Why use Web-Shells
+
+* Persistent Remote Access
+
+ - File allows repeated access without having to build listeners/connections
+ - Attackers may password-protect and patch vulnerabilities so others can't access
+
+* Privilege Escalation
+
+ - Can run commands as web server user - can attempt local privledge escalation
+
+* Pivot and Launch 
+
+* Botnet "zombie"
+
+
+
 
